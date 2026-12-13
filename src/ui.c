@@ -301,8 +301,8 @@ ui_init(void)
     evas_object_show(hbox);
     
     Evas_Object *slider = elm_slider_add(win);
-    elm_slider_min_max_set(slider, 2500, 6500);
-    elm_slider_value_set(slider, 4500);
+    elm_slider_min_max_set(slider, 1500, 6500);
+    elm_slider_value_set(slider, 4000);
     elm_object_text_set(slider, _("Temperature"));
     evas_object_smart_callback_add(slider, "changed", on_slider_changed, NULL);
     elm_slider_indicator_show_set(slider, EINA_TRUE);

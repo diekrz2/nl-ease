@@ -74,6 +74,15 @@ void xrandr_set_temperature(int temp)
     float r = 1.0f;
     float g = 0.5f + 0.5f * ratio;
     float b = 0.2f + 0.8f * ratio * ratio;
+    
+       /* Extended warm range: below 2500 the curve keeps falling
+       instead of flattening out */
+    if (temp < 2500) {
+        float t = (2500.0f - temp) / 1500.0f;   /* 0 at 2500 -> 1 at 1000 */
+        if (t > 1) t = 1;
+        g = 0.636f - t * (0.636f - 0.35f);
+        b = 0.260f - t * (0.260f - 0.05f);
+    }
 
     snprintf(gamma,
              sizeof(gamma),
