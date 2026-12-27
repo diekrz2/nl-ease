@@ -3,7 +3,7 @@
 A tool to easily set the night light. Simple tool written in C and the Enlightenment Foundation Libraries. It allows you to choose the color intensity thanks to **xrandr**, set a start time, end time and save the settings. \
 (nl = "night light")
 
-Designed for Bodhi Linux 7 but may also work on other distros with EFL development package installed.\
+Designed for Bodhi Linux but it also works on other Debian-based distros with EFL development package installed.\
 Supported languages: English, French, Italian, Polish, Portuguese and Spanish
 
 <img width="308" height="316" alt="shot-2026-06-28_16-39-57" src="https://github.com/user-attachments/assets/bf7c9c7d-dcde-4609-8b33-53235cabc7da" />
